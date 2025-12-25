@@ -10,22 +10,9 @@
 		77DB92342EF90B9000DADD91 /* NewApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NewApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		77DB92462EF90B9000DADD91 /* Exceptions for "NewApp" folder in "NewApp" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 77DB92332EF90B9000DADD91 /* NewApp */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		77DB92362EF90B9000DADD91 /* NewApp */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				77DB92462EF90B9000DADD91 /* Exceptions for "NewApp" folder in "NewApp" target */,
-			);
 			path = NewApp;
 			sourceTree = "<group>";
 		};
@@ -98,7 +85,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 77DB922F2EF90B9000DADD91 /* Build configuration list for PBXProject "NewApp" */;
+			buildConfigurationList = 77DB922F2EF90B9000DADD91 /* Build configuration list for PBXProject "Counter" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -326,7 +313,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		77DB922F2EF90B9000DADD91 /* Build configuration list for PBXProject "NewApp" */ = {
+		77DB922F2EF90B9000DADD91 /* Build configuration list for PBXProject "Counter" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				77DB924A2EF90B9000DADD91 /* Debug */,
